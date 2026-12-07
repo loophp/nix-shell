@@ -185,11 +185,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795285214,
-        "narHash": "sha256-RgyYD6qFr+FNYNrIv/wh1j/ABETm+ZFPpGTJQw7HN2o=",
+        "lastModified": 1795888316,
+        "narHash": "sha256-4JGa12zpNeILrEUIoTYWJ+j7qn0dovx3gRTozl81lrI=",
         "owner": "fossar",
         "repo": "nix-phps",
-        "rev": "849aee069a1237b7433ef1fbab1660cef5d40afb",
+        "rev": "52bff7749fc19455c722f20b4af0a2e1cef19d54",
         "type": "github"
       },
       "original": {
